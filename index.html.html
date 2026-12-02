@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Madivi Sai Naga Kousikh — AI/ML &amp; Backend Developer</title>
+<meta name="description" content="Final-year CSE student (graduating 2027) building NLP and AI/ML projects in Python: document Q&amp;A, fake news detection and a voice assistant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --surface:#ffffff; --ink:#1f1f1f; --muted:#5e5e5e; --line:#f6d9c4;
+  --accent:#d9480f; --accent-ink:#ffffff; --tint:#fff0e4;
+  --display:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
+  --body:'Source Serif 4',Georgia,'Times New Roman',serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.075rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center;padding:1.25rem 0;font-family:var(--display);font-weight:500;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+nav .sp{flex:1}
+.theme{font:inherit;background:none;border:1px solid var(--line);color:var(--ink);padding:.3rem .8rem;border-radius:99px;cursor:pointer}
+
+/* hero */
+.hero{padding:4rem 0 3.5rem}
+.hero h1{font-size:clamp(3rem,10.5vw,7.5rem);font-weight:800;letter-spacing:-.035em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--accent)}
+.hero p.lead{max-width:36rem;font-size:1.25rem;margin:1.75rem 0 0;color:var(--muted)}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem;font-family:var(--display);font-weight:700}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;text-decoration:none;border:2px solid var(--accent);color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}html{scroll-behavior:auto}}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section>.wrap{display:grid;grid-template-columns:12rem 1fr;gap:2rem}
+section h2{font-size:1.6rem;font-weight:700;letter-spacing:-.01em}
+@media (max-width:760px){section>.wrap{grid-template-columns:1fr;gap:1.25rem}}
+
+/* projects */
+.proj{border-bottom:1px solid var(--line)}
+.proj:first-child{border-top:1px solid var(--line)}
+.proj summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:1.25rem 0;font-family:var(--display);font-weight:700;font-size:clamp(1.4rem,3.4vw,2rem);letter-spacing:-.015em}
+.proj summary::-webkit-details-marker{display:none}
+.proj summary::after{content:"+";font-weight:500;color:var(--accent);font-size:1.8rem;line-height:1}
+.proj[open] summary::after{content:"\2212"}
+.proj summary:hover{color:var(--accent)}
+.proj .body{padding:0 0 1.5rem;max-width:40rem}
+.proj .body p{margin:.2rem 0 .8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 0;padding:0;list-style:none}
+.chips li{font-family:var(--display);font-size:.82rem;font-weight:500;background:var(--tint);padding:.2rem .65rem;border-radius:99px}
+.link{font-family:var(--display);font-weight:700;color:var(--accent);display:inline-block;margin-top:.6rem}
+
+.status{display:inline-flex;align-items:center;gap:.6rem;margin:1.5rem 0 0;font-family:var(--display);font-weight:500;font-size:.95rem;border:1px solid var(--line);background:var(--surface);padding:.35rem .9rem;border-radius:99px}
+.status .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-out 3}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,72,15,.5)}100%{box-shadow:0 0 0 .7rem rgba(217,72,15,0)}}
+@media (prefers-reduced-motion:reduce){.status .dot{animation:none}}
+.flow{list-style:none;margin:1rem 0 .4rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem .35rem;align-items:center;font-family:var(--display);font-size:.88rem;font-weight:500}
+.flow li{background:var(--surface);border:1px solid var(--line);padding:.3rem .7rem;border-radius:.4rem}
+.flow li+li::before{content:"\203A";color:var(--accent);font-weight:800;margin-right:.7rem;margin-left:-.35rem;position:relative;left:-.2rem}
+.flow li+li{border-left:1px solid var(--line)}
+.flowlabel{font-family:var(--display);font-weight:700;font-size:.9rem;margin:1.1rem 0 0}
+.copy{font:inherit;font-family:var(--display);font-weight:700;background:none;border:2px solid var(--accent);color:var(--accent);padding:.45rem 1rem;border-radius:.5rem;cursor:pointer;margin-top:1rem}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+
+/* animation */
+@keyframes rise{from{opacity:0;transform:translateY(1.6rem)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.85) translateY(.4rem)}to{opacity:1;transform:none}}
+.bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:20}
+.hero h1 span{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 .l2{animation-delay:.18s}
+.hero p.lead{animation:rise .9s cubic-bezier(.2,.7,.2,1) .4s both}
+.hero .status{animation:rise .9s cubic-bezier(.2,.7,.2,1) .55s both}
+.hero .cta{animation:rise .9s cubic-bezier(.2,.7,.2,1) .7s both}
+.js .reveal{opacity:0;transform:translateY(1.5rem);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.proj[open] .body{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.proj[open] .flow li{animation:pop .45s cubic-bezier(.3,1.4,.5,1) both}
+.proj[open] .flow li:nth-child(1){animation-delay:.15s}
+.proj[open] .flow li:nth-child(2){animation-delay:.3s}
+.proj[open] .flow li:nth-child(3){animation-delay:.45s}
+.proj[open] .flow li:nth-child(4){animation-delay:.6s}
+.proj[open] .flow li:nth-child(5){animation-delay:.75s}
+.proj summary{transition:color .2s,padding-left .25s}
+.proj summary:hover{padding-left:.6rem}
+.chips li{transition:background .2s,color .2s,transform .2s}
+.chips li:hover{background:var(--accent);color:#fff;transform:translateY(-3px)}
+.link{text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+.link:hover{background-size:100% 2px}
+.btn{transition:transform .2s,background .2s,color .2s}
+.btn:not(.pri):hover{background:var(--accent);color:#fff}
+.js .tl li::before{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1)}
+.js .reveal.in .tl li::before{transform:scale(1)}
+.js .reveal.in .tl li:nth-child(2)::before{transition-delay:.3s}
+.skills>div{transition:transform .25s}
+.skills>div:hover{transform:translateY(-4px)}
+.skills>div:hover h3{color:var(--accent)}
+nav a{background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;transition:background-size .3s,color .2s}
+nav a:hover{background-size:100% 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}.js .tl li::before{transform:none}.bar{display:none}}
+
+/* timeline (a real sequence) */
+.tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 1.5rem;list-style:none}
+.tl li{position:relative;margin-bottom:2rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl h3{font-size:1.25rem;font-weight:700}
+.tl .org{color:var(--muted);font-style:italic}
+.tl p{margin:.4rem 0 0;max-width:40rem}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem 2rem}
+.skills h3{font-size:1.05rem;margin-bottom:.4rem}
+.skills p{margin:0;color:var(--muted);font-size:1rem}
+
+ul.plain{padding-left:1.1rem;margin:0;max-width:40rem}
+ul.plain li{margin-bottom:.55rem}
+.edu{display:grid;gap:1rem}
+.edu b{font-family:var(--display)}
+.edu span{color:var(--muted)}
+
+.contact a.big{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,5vw,2.6rem);letter-spacing:-.02em;text-decoration:none;color:var(--accent);word-break:break-all}
+.contact ul{list-style:none;padding:0;margin:1.5rem 0 0;display:flex;gap:1.5rem;flex-wrap:wrap;font-family:var(--display);font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<header class="wrap">
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1><span>Madivi <em style="font-style:normal;color:var(--accent)">Sai</em></span><span class="l2">Naga Kousikh</span></h1>
+    <p class="lead">Final-year B.Tech CSE student (graduating 2027) building practical AI tools in Python: document Q&amp;A, fake news detection and voice assistants.</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Open to AI/ML and backend roles</p>
+    <div class="cta">
+      <a class="btn pri" href="#projects">See my projects</a>
+      <a class="btn" href="mailto:koushikmadivi@gmail.com">Email me</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <div>
+        <p style="margin-top:0;max-width:40rem">I’m a final-year Computer Science Engineering student at Adikavi Nannaya University, Rajahmundry (graduating 2027), focused on Python, NLP and AI/ML. I’ve built a fake news classifier, a speech-driven voice assistant and a LangChain/FAISS document Q&amp;A system.</p>
+        <p style="max-width:40rem">I’m looking for an AI/ML or backend engineering role where I can build useful, intelligent applications and keep learning by solving real problems.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div>
+        <details class="proj" open>
+          <summary>AI Context Summarizer</summary>
+          <div class="body">
+            <p>Helps students and professionals grasp long documents fast. It summarizes text and PDFs and answers questions directly from their content.</p>
+            <p>FLAN-T5 Base, GPT-2 and PDFPlumber produce the summaries. LangChain, Sentence Transformers and FAISS semantic search power the Q&amp;A, served through Flask.</p>
+            <p class="flowlabel">How it works</p>
+            <ol class="flow"><li>Text or PDF</li><li>PDFPlumber</li><li>FLAN-T5 / GPT-2 summary</li><li>Sentence Transformers + FAISS</li><li>Answers to your questions</li></ol>
+            <ul class="chips"><li>Python</li><li>Flask</li><li>Hugging Face</li><li>LangChain</li><li>FAISS</li><li>Sentence Transformers</li><li>PDFPlumber</li></ul>
+            <a class="link" href="https://github.com/koushikmadivi-kk" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </details>
+        <details class="proj">
+          <summary>Fake News Detection System</summary>
+          <div class="body">
+            <p>Helps readers check whether a news article is likely fake before trusting or sharing it, tackling online misinformation.</p>
+            <p>An NLP classifier with preprocessing, keyword extraction and analysis, paired with an HTML frontend, Python backend, secure login and a database.</p>
+            <p class="flowlabel">How it works</p>
+            <ol class="flow"><li>News article</li><li>Preprocessing</li><li>Keyword extraction</li><li>NLP classifier</li><li>Likely fake or not</li></ol>
+            <ul class="chips"><li>Python</li><li>NLP</li><li>HTML</li><li>Database</li></ul>
+            <a class="link" href="https://github.com/koushikmadivi-kk" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </details>
+        <details class="proj">
+          <summary>IQ — AI Voice Assistant</summary>
+          <div class="body">
+            <p>A hands-free assistant for everyday tasks: web and Wikipedia search, opening apps, news, time and date. It improves convenience and accessibility.</p>
+            <p>SpeechRecognition handles voice input and pyttsx3 speaks the replies. APIs and system automation do the work, and I tuned the commands for better accuracy. A research paper is based on this project.</p>
+            <p class="flowlabel">How it works</p>
+            <ol class="flow"><li>Your voice</li><li>SpeechRecognition</li><li>Command matching</li><li>APIs + system automation</li><li>pyttsx3 spoken reply</li></ol>
+            <ul class="chips"><li>Python</li><li>SpeechRecognition</li><li>pyttsx3</li><li>APIs</li></ul>
+            <a class="link" href="https://github.com/koushikmadivi-kk" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="tl">
+        <li>
+          <h3>AI &amp; ML Intern</h3>
+          <div class="org">SPYPRO Security Solutions</div>
+          <p>Built a Fake News Detection System in Python, covering data preprocessing, keyword extraction and NLP-based classification. Integrated the frontend, backend logic, authentication and database, used Git for version control and validated model output.</p>
+        </li>
+        <li>
+          <h3>AI Intern</h3>
+          <div class="org">TechnGlobal</div>
+          <p>Completed Artificial Intelligence internship training and earned a Letter of Recommendation from the company.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Programming</h3><p>Python (OOP, file handling, exception handling), C</p></div>
+        <div><h3>AI/ML &amp; NLP</h3><p>Text preprocessing, keyword extraction, news classification, Hugging Face Transformers (FLAN-T5, GPT-2), Sentence Transformers, LangChain, FAISS</p></div>
+        <div><h3>Web &amp; backend</h3><p>Flask, Django, HTML, CSS, REST APIs</p></div>
+        <div><h3>Databases</h3><p>SQLite, MongoDB</p></div>
+        <div><h3>Libraries</h3><p>NumPy, Pandas, SpeechRecognition, pyttsx3, PDFPlumber</p></div>
+        <div><h3>Tools</h3><p>Git, GitHub, MS Office, Canva, Adobe Photoshop</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="wrap">
+      <h2>Achievements &amp; certifications</h2>
+      <div>
+        <ul class="plain">
+          <li>Independently designed and developed the IQ AI Voice Assistant in Python.</li>
+          <li>Wrote a research paper, “Implementation of a Voice-Enabled Intelligent Personal Assistant using NLP and Large Language Models”, based on the IQ project.</li>
+          <li>TechnGlobal: Artificial Intelligence completion certificate, industrial certificate and Letter of Recommendation.</li>
+          <li>SPYPRO Security Solutions: AI with Python internship and Fake News Detection project.</li>
+          <li>Forage (Tata Group): GenAI-Powered Data Analytics job simulation.</li>
+          <li>IBM SkillsBuild: Data Analytics Fluency pathway.</li>
+          <li>IIT Hyderabad: Drones &amp; Wireless Communication workshop.</li>
+          <li>Participated in AI workshops and technical learning activities.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><b>B.Tech, Computer Science Engineering</b><br><span>Adikavi Nannaya University, Rajahmundry · 2023–2027 · CGPA 7.5</span></div>
+        <div><b>Intermediate</b><br><span>Sri Chaitanya Junior College (BIEAP) · 75%</span></div>
+        <div><b>SSC</b><br><span>DAV Public School (BSEAP) · CGPA 8.9</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div>
+        <a class="big" href="mailto:koushikmadivi@gmail.com">koushikmadivi@gmail.com</a><br>
+        <button class="copy" id="copy" type="button">Copy email address</button>
+        <ul>
+          <li><a href="tel:+919701201827">+91 97012 01827</a></li>
+          <li><a href="https://github.com/koushikmadivi-kk" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/madivi-sai-naga-kousikh-1b691135a" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <p style="color:var(--muted);margin-top:1.5rem">Based in Chinturu, Andhra Pradesh.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Madivi Sai Naga Kousikh</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  var els=document.querySelectorAll('section>.wrap');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el){el.classList.add('reveal');io.observe(el)});
+  }
+  var bar=document.getElementById('bar'),tick=false;
+  function upd(){var h=document.documentElement.scrollHeight-window.innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,window.scrollY/h):0)+')';tick=false}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  var cb=document.getElementById('copy');
+  cb.addEventListener('click',function(){
+    var done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy email address'},1800)};
+    try{navigator.clipboard.writeText('koushikmadivi@gmail.com').then(done,function(){cb.textContent='Select the address above'})}catch(e){cb.textContent='Select the address above'}
+  });
+  if(btn)btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(root.getAttribute('data-theme')!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
